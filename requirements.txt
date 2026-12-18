@@ -1,0 +1,7 @@
+# Free, open-source, local-only dependencies. No paid APIs, no keys.
+pandas>=2.0
+openpyxl>=3.1
+python-docx>=1.1
+python-pptx>=0.6.21
+# Optional, only for HTML->PDF report rendering (needs system libs like Pango):
+# weasyprint>=60

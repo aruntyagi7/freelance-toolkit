@@ -1,0 +1,35 @@
+# Secrets / credentials — never commit
+.env
+.env.*
+*.key
+*.pem
+credentials*
+*secret*
+*token*
+
+# Client work — never commit real client files or personal data
+clients/
+client_data/
+private/
+*.xlsx
+*.xlsm
+*.docx
+*.pdf
+!examples/*.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Local outputs
+output/
+tmp/
+*_cleaned.xlsx
+*_clean.csv
