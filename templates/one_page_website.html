@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<!--
+  One-page small-business website template (freelance-toolkit).
+  Gig: gigs/website.md. Replace every {{PLACEHOLDER}} with real client facts.
+  Rules: no invented reviews/ratings/claims; testimonials only if the client
+  supplies real ones with permission. Client owns domain + hosting.
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{BUSINESS_NAME}} — {{MAIN_SERVICE}} in {{CITY}}</title>
+<meta name="description" content="{{META_DESCRIPTION_140_155_CHARS}}">
+<meta property="og:title" content="{{BUSINESS_NAME}} — {{MAIN_SERVICE}} in {{CITY}}">
+<meta property="og:description" content="{{META_DESCRIPTION_140_155_CHARS}}">
+<meta property="og:type" content="website">
+<style>
+  :root{--brand:#1f4e79;--brand-dark:#163a5c;--accent:#f59e0b;--ink:#1f2937;--muted:#6b7280;--bg:#ffffff;--soft:#f3f6fa}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);line-height:1.6}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid #e5e7eb;z-index:10}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px}
+  .logo{font-weight:800;color:var(--brand);font-size:1.15rem}
+  .btn{display:inline-block;background:var(--accent);color:#111827;font-weight:700;padding:12px 22px;border-radius:8px;text-decoration:none}
+  .btn:hover{background:#d97706;color:#fff}
+  .btn-outline{background:transparent;border:2px solid var(--brand);color:var(--brand)}
+  .hero{background:linear-gradient(135deg,var(--brand),var(--brand-dark));color:#fff;padding:72px 0}
+  .hero h1{font-size:2.4rem;line-height:1.15;margin-bottom:16px}
+  .hero p{font-size:1.1rem;opacity:.92;max-width:640px;margin-bottom:28px}
+  section{padding:56px 0}
+  section.soft{background:var(--soft)}
+  h2{font-size:1.7rem;color:var(--brand);margin-bottom:24px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+  .card{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:24px}
+  .card h3{margin-bottom:8px}
+  .price{color:var(--brand);font-weight:800}
+  details{background:#fff;border:1px solid #e5e7eb;border-radius:10px;padding:16px 20px;margin-bottom:12px}
+  summary{font-weight:700;cursor:pointer}
+  footer{background:var(--brand-dark);color:#dbeafe;padding:36px 0;font-size:.95rem}
+  .chat-float{position:fixed;right:18px;bottom:18px;background:#25d366;color:#fff;font-weight:700;
+    padding:13px 20px;border-radius:999px;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+  @media(max-width:640px){.hero h1{font-size:1.8rem}.hero{padding:48px 0}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"{{SCHEMA_TYPE_LocalBusiness}}",
+ "name":"{{BUSINESS_NAME}}","telephone":"{{PHONE}}",
+ "address":{"@type":"PostalAddress","addressLocality":"{{CITY}}","addressRegion":"{{STATE}}","addressCountry":"{{COUNTRY}}"},
+ "openingHours":"{{OPENING_HOURS}}"}
+</script>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="logo">{{BUSINESS_NAME}}</div>
+  <a class="btn" href="tel:{{PHONE_LINK}}">Call {{PHONE}}</a>
+</div></header>
+
+<div class="hero"><div class="wrap">
+  <h1>{{HERO_HEADLINE_BENEFIT_FIRST}}</h1>
+  <p>{{HERO_SUBTEXT_WHO_YOU_HELP_AND_WHY}}</p>
+  <a class="btn" href="#contact">{{PRIMARY_CTA}}</a>
+  <a class="btn btn-outline" style="border-color:#fff;color:#fff" href="#services">See services</a>
+</div></div>
+
+<section id="services"><div class="wrap">
+  <h2>Our services</h2>
+  <div class="grid">
+    <div class="card"><h3>{{SERVICE_1}}</h3><p>{{SERVICE_1_DESC}}</p><p class="price">{{SERVICE_1_PRICE_OR_FROM}}</p></div>
+    <div class="card"><h3>{{SERVICE_2}}</h3><p>{{SERVICE_2_DESC}}</p><p class="price">{{SERVICE_2_PRICE_OR_FROM}}</p></div>
+    <div class="card"><h3>{{SERVICE_3}}</h3><p>{{SERVICE_3_DESC}}</p><p class="price">{{SERVICE_3_PRICE_OR_FROM}}</p></div>
+    <div class="card"><h3>{{SERVICE_4}}</h3><p>{{SERVICE_4_DESC}}</p><p class="price">{{SERVICE_4_PRICE_OR_FROM}}</p></div>
+  </div>
+</div></section>
+
+<section class="soft"><div class="wrap">
+  <h2>Why choose {{BUSINESS_NAME}}?</h2>
+  <div class="grid">
+    <div class="card"><h3>{{TRUST_POINT_1_TITLE}}</h3><p>{{TRUST_POINT_1_DESC_REAL_FACT_ONLY}}</p></div>
+    <div class="card"><h3>{{TRUST_POINT_2_TITLE}}</h3><p>{{TRUST_POINT_2_DESC_REAL_FACT_ONLY}}</p></div>
+    <div class="card"><h3>{{TRUST_POINT_3_TITLE}}</h3><p>{{TRUST_POINT_3_DESC_REAL_FACT_ONLY}}</p></div>
+  </div>
+  <!-- Testimonials: only real, client-supplied, with permission. Otherwise delete this block. -->
+  <!-- <div class="card"><p>"{{REAL_TESTIMONIAL}}"</p><p><strong>{{CUSTOMER_NAME}}</strong>, {{CITY}}</p></div> -->
+</div></section>
+
+<section><div class="wrap">
+  <h2>Frequently asked questions</h2>
+  <details><summary>{{FAQ_1_Q}}</summary><p>{{FAQ_1_A}}</p></details>
+  <details><summary>{{FAQ_2_Q}}</summary><p>{{FAQ_2_A}}</p></details>
+  <details><summary>{{FAQ_3_Q}}</summary><p>{{FAQ_3_A}}</p></details>
+  <details><summary>{{FAQ_4_Q}}</summary><p>{{FAQ_4_A}}</p></details>
+</div></section>
+
+<section class="soft" id="contact"><div class="wrap">
+  <h2>Get in touch</h2>
+  <p><strong>{{BUSINESS_NAME}}</strong><br>{{ADDRESS_LINE}}, {{CITY}}, {{STATE}}<br>
+  Phone: <a href="tel:{{PHONE_LINK}}">{{PHONE}}</a><br>
+  Email: <a href="mailto:{{EMAIL}}">{{EMAIL}}</a><br>
+  Hours: {{OPENING_HOURS_HUMAN}}</p>
+  <p style="margin-top:20px"><a class="btn" href="tel:{{PHONE_LINK}}">{{PRIMARY_CTA}}</a></p>
+</div></section>
+
+<footer><div class="wrap">
+  © {{YEAR}} {{BUSINESS_NAME}}. {{SERVICE_AREA_LINE}}
+</div></footer>
+
+<a class="chat-float" href="{{WHATSAPP_OR_CHAT_LINK}}">Chat with us</a>
+</body>
+</html>
