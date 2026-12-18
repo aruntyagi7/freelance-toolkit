@@ -1,0 +1,4 @@
+sku,product,unit,opening_stock,reorder_level,unit_cost
+EX-001,Example Widget A (fictional),pcs,120,30,4.50
+EX-002,Example Widget B (fictional),pcs,45,20,7.25
+EX-003,Example Carton Box (fictional),box,300,80,0.90
